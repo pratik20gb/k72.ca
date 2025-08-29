@@ -1,12 +1,21 @@
-# React + Vite
+# 🎨 K72 Website Recreation  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a **personal project** where I recreated the award-winning [K72 Agency website](https://k72.ca/en) to practice modern front-end development.  
+The aim of this project was to strengthen my skills in **React, animations, and responsive UI design** while replicating the original site’s **minimalistic and interactive style**.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack  
+- ⚛️ **React.js** – Component-based structure  
+- 🎨 **Tailwind CSS** – Utility-first styling  
+- 🎬 **GSAP** – Advanced animations  
+- 🌀 **Framer Motion** – Smooth transitions  
+- 📜 **Locomotive Scroll** – Parallax and scroll effects  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features  
+- Responsive and modern UI  
+- Smooth animations & transitions  
+- Parallax scroll effects for better storytelling  
+- Pixel-perfect recreation of the original K72 website  
